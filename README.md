@@ -4,7 +4,7 @@
 
 **Free cheat menu for Windrose: god mode, one hit kills, fly, teleport, the whole map, free craft and infinite ammo. For solo play or a world you host.**
 
-[**Download**](https://github.com/ArashBellux/WindYar/releases/latest/download/WindYar.zip) · [فارسی](README.fa.md) · [Report a problem](https://github.com/ArashBellux/WindYar/issues)
+[فارسی](README.fa.md) · [Report a problem](https://github.com/ArashBellux/WindYar/issues)
 
 > WindYar is proprietary. You're free to download and use it, but copying, editing, reverse-engineering or re-uploading it is not allowed.
 
@@ -60,28 +60,14 @@ No mods and no changed game files. Open it next to Windrose, press `Insert`, and
 
 ## How to use it
 
-1. Download [`WindYar.zip`](https://github.com/ArashBellux/WindYar/releases/latest/download/WindYar.zip) and unzip it.
+1. Get `WindYar.zip` from [Releases](https://github.com/ArashBellux/WindYar/releases) and unzip it.
 2. Open Windrose and load your world.
 3. Open `WindYar.exe` and wait until it says **CONNECTED**.
 4. Go back to the game and press `Insert`.
 
 For teleport, keep only one mark on the map, then press `F3`.
 
-WindYar is for solo play and for worlds you host yourself with "Host a Game". After a big game update some options can stop working until there is a new version here.
-
-## Is it safe?
-
-- It makes no network connections. It has no account, ads or tracking.
-- It doesn't change any game file. It works on the game's memory while the game is running, so the options are gone when you restart the game. What you built, collected or opened on the map can stay in your save, so make a copy of the save first if you want to go back.
-- The program is closed-source; copying or editing it is not allowed.
-- The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change another program's memory. You can compare the SHA-256 of `WindYar.exe` with the one below before you run it.
-- **This page is the only official place to download it.**
-
-SHA-256 of `WindYar.exe` 3.0:
-
-```
-0df96e1ec5bc77b8d64b52753b0612a206e6931953893b9e73a9450bf3d00e8e
-```
+WindYar is for solo play and for worlds you host yourself with "Host a Game". After a big game update some options can stop working until there is a new version here. What you build, collect or open on the map can stay in your save, so copy the save first if you want to go back.
 
 ## Support
 
