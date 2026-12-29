@@ -72,7 +72,7 @@ WindYar is for solo play and for worlds you host yourself with "Host a Game". Af
 ## Is it safe?
 
 - It makes no network connections. It has no account, ads or tracking.
-- It doesn't change any game file. It works on the game's memory while the game is running, so everything is back to normal when you restart the game.
+- It doesn't change any game file. It works on the game's memory while the game is running, so the options are gone when you restart the game. What you built, collected or opened on the map can stay in your save, so make a copy of the save first if you want to go back.
 - The program is closed-source; copying or editing it is not allowed.
 - The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change another program's memory. You can compare the SHA-256 of `WindYar.exe` with the one below before you run it.
 - **This page is the only official place to download it.**
