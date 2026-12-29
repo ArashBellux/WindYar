@@ -23,7 +23,10 @@ No mods and no changed game files. Open it next to Windrose, press `Insert`, and
 <img src="docs/firstperson.gif" width="49%" alt="Switching to first person">
 </p>
 
-<!-- VIDEO -->
+<p align="center">
+<a href="https://youtu.be/6C97heTSMfQ"><img src="docs/video.jpg" width="70%" alt="WindYar trailer"></a><br>
+<a href="https://youtu.be/6C97heTSMfQ">Watch the trailer on YouTube</a>
+</p>
 
 ## What it does
 

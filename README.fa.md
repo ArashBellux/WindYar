@@ -25,7 +25,10 @@
 <img src="docs/firstperson.gif" width="49%" alt="رفتن به دید اول‌شخص">
 </p>
 
-<!-- VIDEO -->
+<p align="center">
+<a href="https://youtu.be/6C97heTSMfQ"><img src="docs/video.jpg" width="70%" alt="ویدیوی معرفی ویندیار"></a><br>
+<a href="https://youtu.be/6C97heTSMfQ">ویدیوی معرفی در یوتیوب</a>
+</p>
 
 ## چی کار می‌کنه
 
