@@ -4,7 +4,7 @@
 
 **Free cheat menu for Windrose: god mode, one hit kills, fly, teleport, the whole map, free craft and infinite ammo. For solo play or a world you host.**
 
-[فارسی](README.fa.md) · [Report a problem](https://github.com/ArashBellux/WindYar/issues)
+[**Download**](https://github.com/ArashBellux/WindYar/releases/latest) · [فارسی](README.fa.md) · [Report a problem](https://github.com/ArashBellux/WindYar/issues)
 
 > WindYar is proprietary. You're free to download and use it, but copying, editing, reverse-engineering or re-uploading it is not allowed.
 
@@ -60,9 +60,9 @@ No mods and no changed game files. Open it next to Windrose, press `Insert`, and
 
 ## How to use it
 
-1. Get `WindYar.zip` from [Releases](https://github.com/ArashBellux/WindYar/releases) and unzip it.
+1. Download `WindYar-v3.0.exe` from the [latest release](https://github.com/ArashBellux/WindYar/releases/latest). There is nothing to install.
 2. Open Windrose and load your world.
-3. Open `WindYar.exe` and wait until it says **CONNECTED**.
+3. Open WindYar and wait until it says **CONNECTED**.
 4. Go back to the game and press `Insert`.
 
 For teleport, keep only one mark on the map, then press `F3`.

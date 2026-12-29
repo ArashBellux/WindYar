@@ -2,7 +2,7 @@
 
 # ویندیار، چیت بازی Windrose
 
-[English](README.md) · [گزارش مشکل](https://github.com/ArashBellux/WindYar/issues)
+[**دانلود**](https://github.com/ArashBellux/WindYar/releases/latest) · [English](README.md) · [گزارش مشکل](https://github.com/ArashBellux/WindYar/issues)
 
 > ویندیار اختصاصیه. دانلود و استفاده‌اش آزاده، ولی کپی، دستکاری، مهندسی معکوس یا آپلود دوبارهٔ اون مجاز نیست.
 
@@ -50,7 +50,7 @@
 
 ## چطوری استفاده کنم
 
-۱. فایل `WindYar.zip` رو از [Releases](https://github.com/ArashBellux/WindYar/releases) بگیر و از حالت فشرده دربیار.
+۱. فایل `WindYar-v3.0.exe` رو از [آخرین نسخه](https://github.com/ArashBellux/WindYar/releases/latest) بگیر. نصب نمی‌خواد.
 
 ۲. بازی رو باز کن و برو توی دنیات.
 
