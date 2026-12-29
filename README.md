@@ -15,17 +15,17 @@
 No mods and no changed game files. Open it next to Windrose, press `Insert`, and the whole menu is on top of the game.
 
 <p align="center">
+<a href="https://youtu.be/6C97heTSMfQ"><img src="docs/video.jpg" width="70%" alt="WindYar trailer"></a><br>
+<a href="https://youtu.be/6C97heTSMfQ">Watch the trailer on YouTube</a>
+</p>
+
+<p align="center">
 <img src="docs/fly.gif" width="49%" alt="Flying over the islands">
 <img src="docs/onehit.gif" width="49%" alt="Clearing a ship's crew with one hit each">
 <img src="docs/map.gif" width="49%" alt="Opening the whole map with one click">
 <img src="docs/teleport.gif" width="49%" alt="Placing a marker and teleporting to it">
 <img src="docs/jump.gif" width="49%" alt="Jumping higher than the trees">
 <img src="docs/firstperson.gif" width="49%" alt="Switching to first person">
-</p>
-
-<p align="center">
-<a href="https://youtu.be/6C97heTSMfQ"><img src="docs/video.jpg" width="70%" alt="WindYar trailer"></a><br>
-<a href="https://youtu.be/6C97heTSMfQ">Watch the trailer on YouTube</a>
 </p>
 
 ## What it does

@@ -17,17 +17,17 @@
 نه مود می‌خواد نه فایلی از بازی رو عوض می‌کنه. کنار بازی بازش کن، دکمهٔ Insert رو بزن و کل منو میاد روی بازی.
 
 <p align="center">
+<a href="https://youtu.be/6C97heTSMfQ"><img src="docs/video.jpg" width="70%" alt="ویدیوی معرفی ویندیار"></a><br>
+<a href="https://youtu.be/6C97heTSMfQ">ویدیوی معرفی در یوتیوب</a>
+</p>
+
+<p align="center">
 <img src="docs/fly.gif" width="49%" alt="پرواز روی جزیره‌ها">
 <img src="docs/onehit.gif" width="49%" alt="وان‌شات کردن خدمهٔ کشتی">
 <img src="docs/map.gif" width="49%" alt="باز شدن کل نقشه با یه کلیک">
 <img src="docs/teleport.gif" width="49%" alt="تلپورت به مارک روی نقشه">
 <img src="docs/jump.gif" width="49%" alt="پرش بلندتر از درخت‌ها">
 <img src="docs/firstperson.gif" width="49%" alt="رفتن به دید اول‌شخص">
-</p>
-
-<p align="center">
-<a href="https://youtu.be/6C97heTSMfQ"><img src="docs/video.jpg" width="70%" alt="ویدیوی معرفی ویندیار"></a><br>
-<a href="https://youtu.be/6C97heTSMfQ">ویدیوی معرفی در یوتیوب</a>
 </p>
 
 ## چی کار می‌کنه
